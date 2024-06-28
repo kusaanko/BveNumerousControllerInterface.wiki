@@ -2,6 +2,9 @@
 
 AtsEXとの連携機能はAtsEXへプラグインをインストールすることで使えるようになります。
 
+> [!WARNING]
+> AtsEXとの連携機能はまだまだ不安定であり、手動でのインストールが必要です。手動でのアップデートが必要になることもあります。詳しくは下の項目をご覧ください。
+
 # ダウンロード
 [Releases](https://github.com/kusaanko/BveNumerousControllerInterface/releases)からダウンロード
 
